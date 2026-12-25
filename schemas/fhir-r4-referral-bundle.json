@@ -1,0 +1,42 @@
+{
+  "resourceType": "Bundle",
+  "id": "clinistry-aura-v11-zero-phi-referral-sample",
+  "type": "collection",
+  "timestamp": "2026-12-24T18:00:00Z",
+  "meta": {
+    "source": "https://www.clinistryhealth.com/ai-receptionist",
+    "tag": [
+      {
+        "code": "ZERO-PHI-SYNTHETIC-SAMPLE"
+      }
+    ]
+  },
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "appt-sample-99214",
+        "status": "booked",
+        "minutesDuration": 30,
+        "description": "Telemedicine New/Multi-Problem Visit (CPT 99214) — Auto-sized 30m w/ 5-Consent ESIGN Verified"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "ref-sample-sleep-hsat",
+        "status": "active",
+        "intent": "order",
+        "priority": "urgent",
+        "code": {
+          "text": "CPT 95806 — Home Sleep Apnea Test (HSAT Type III)"
+        },
+        "reasonCode": [
+          {
+            "text": "Witnessed apneas, habitual snoring, Epworth Sleepiness Scale 14 (.CLINISTRYCOVCHECK verified)"
+          }
+        ]
+      }
+    }
+  ]
+}

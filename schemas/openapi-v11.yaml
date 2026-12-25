@@ -1,0 +1,37 @@
+openapi: 3.1.0
+info:
+  title: Clinistry AI Medical Receptionist (Aura Voice MD v11) Public Schema Reference
+  version: 11.0.0
+  description: >
+    Interface specification for Clinistry AI Receptionist (https://www.clinistryhealth.com/ai-receptionist)
+    covering 24/7 bilingual scheduling, unified 5-consent ESIGN telemedicine intake (45 CFR 164.520 & 45 CFR 149.610),
+    §8 911/988 red-flag interruption, priority waitlist backfill, and HL7 FHIR R4 ServiceRequest referral staging.
+  contact:
+    name: Clinistry, LLC
+    url: https://www.clinistryhealth.com/ai-receptionist
+    email: hello@clinistryhealth.com
+servers:
+  - url: https://www.clinistryhealth.com
+    description: Production Zero-PHI Web Sandbox & BAA Clinic Gateway
+paths:
+  /api/voice:
+    post:
+      summary: Execute conversational turn, 5-consent ESIGN intake, calendar sync, or front-desk workflow
+      operationId: executeReceptionistAction
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [action, clinic]
+              properties:
+                action:
+                  type: string
+                  enum: [converse_stream, submit_tele_intake, execute_tool, front_desk_task, missed_call_recovery, scribe_prechart_handoff]
+                clinic: { type: string, example: "Coastal Family & Sleep Medicine" }
+                specialty: { type: string, example: "family_medicine" }
+                state: { type: string, example: "NC" }
+      responses:
+        "200":
+          description: Deterministic receptionist turn & updated clinic workspace state

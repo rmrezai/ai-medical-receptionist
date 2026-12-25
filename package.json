@@ -1,0 +1,24 @@
+{
+  "name": "@clinistry/ai-medical-receptionist-widget",
+  "version": "11.0.0",
+  "description": "1-line embeddable live voice & scheduling widget, OpenAPI 3.1 schemas, *71/*92 clinic phone forwarding guides, and HL7 FHIR R4 templates for Clinistry AI Medical Receptionist (Aura Voice MD).",
+  "homepage": "https://www.clinistryhealth.com/ai-receptionist",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rmrezai/ai-medical-receptionist.git"
+  },
+  "main": "dist/aura-voice-widget.js",
+  "keywords": [
+    "ai-receptionist",
+    "medical-ai-receptionist",
+    "healthcare-voice-ai",
+    "hipaa-voice-agent",
+    "direct-primary-care",
+    "fhir-r4",
+    "medical-scheduling",
+    "telemedicine-intake",
+    "clinistry"
+  ],
+  "author": "Reza Rezai, MD — Clinistry, LLC (https://www.clinistryhealth.com)",
+  "license": "MIT"
+}
